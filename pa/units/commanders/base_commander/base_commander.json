@@ -5,7 +5,8 @@
   "strategic_icon_priority": 0,
   "max_health": 12500,
   "build_metal_cost": 25000,
-  "buildable_types": "CmdBuild",
+  "wreckage_health_frac": 1.0,
+  "buildable_types": "CmdBuild & Custom58",
   "show_in_orbital_layer": true,
   "armor_type": "AT_Commander",
   "attachable": {
@@ -31,11 +32,13 @@
     "metal": 1500
   },
   "unit_types": [
+    "UNITTYPE_Custom58",
     "UNITTYPE_Commander",
     "UNITTYPE_Construction",
     "UNITTYPE_Mobile",
     "UNITTYPE_Offense",
     "UNITTYPE_Land",
+    "UNITTYPE_Amphibious",
     "UNITTYPE_NoBuild"
   ],
   "command_caps": [
@@ -56,9 +59,9 @@
     "type": "amphibious",
     "acceleration": 60,
     "brake": -1,
-    "move_speed": 6,
-    "turn_speed": 90,
-    "turn_in_place": false,
+    "move_speed": 8,
+    "turn_speed": 180,
+    "turn_in_place": true,
     "park_stamp": {
       "shape": "sphere",
       "cost": 20,
@@ -74,13 +77,18 @@
         {
           "move_type": "hover",
           "stamp_type": "simple"
+        },
+        {
+          "move_type": "water-hover",
+          "stamp_type": "simple"
         }
       ]
     }
   },
   "physics": {
     "radius": 9,
-    "sync_radius_to_extents": true
+    "sync_radius_to_extents": true,
+    "air_friction": 1
   },
   "recon": {
     "observer": {
@@ -122,14 +130,15 @@
       "spec_id": "/pa/tools/uber_cannon/uber_cannon.json",
       "aim_bone": "bone_turret",
       "muzzle_bone": "socket_rightMuzzle",
-      "secondary_weapon": true
+      "secondary_weapon": true,
+      "show_range": false
     },
     {
       "spec_id": "/pa/units/commanders/base_commander/base_commander_tool_aa_weapon.json",
       "aim_bone": "bone_turret",
       "muzzle_bone": "socket_rightMuzzle",
       "primary_weapon": false,
-      "show_range": false
+      "show_range": true
     },
     {
       "spec_id": "/pa/units/commanders/base_commander/base_commander_tool_torpedo_weapon.json",
@@ -160,285 +169,15 @@
       "bone": "socket_leftMuzzle"
     },
     {
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "bone": "bone_root",
       "type": "idle",
       "filename": "/mod/disco_trail.json",
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "bone": "bone_root",
-      "type": "idle",
-      "filename": "/mod/disco_trail.json",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "filename": "/mod/disco_trail.json",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "type": "idle",
-      "bone": "bone_root",
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "bone": "bone_root",
-      "type": "idle",
-      "filename": "/mod/disco_trail.json",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "bone": "bone_root",
-      "type": "idle",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "filename": "/mod/disco_trail.json",
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "type": "idle",
-      "bone": "bone_root",
-      "filename": "/mod/disco_trail.json",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "bone": "bone_root",
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "filename": "/mod/disco_trail.json",
-      "type": "idle",
-      "offset": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "bone": "bone_root",
-      "filename": "/mod/disco_trail.json",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "type": "idle",
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "filename": "/mod/disco_trail.json",
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "type": "idle",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "bone": "bone_root"
-    },
-    {
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "type": "idle",
-      "filename": "/mod/disco_trail.json",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "bone": "bone_root"
-    },
-    {
-      "filename": "/mod/disco_trail.json",
-      "type": "idle",
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "bone": "bone_root"
-    },
-    {
-      "filename": "/mod/disco_trail.json",
-      "bone": "bone_root",
-      "type": "idle",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "type": "idle",
-      "filename": "/mod/disco_trail.json",
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "bone": "bone_root",
-      "offset": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "bone": "bone_root",
-      "filename": "/mod/disco_trail.json",
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "type": "idle"
-    },
-    {
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "bone": "bone_root",
-      "filename": "/mod/disco_trail.json",
-      "type": "idle"
-    },
-    {
-      "bone": "bone_root",
-      "filename": "/mod/disco_trail.json",
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "type": "idle",
-      "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "type": "idle",
       "bone": "bone_root",
       "offset": [
         0,
         0,
         0
       ],
-      "filename": "/mod/disco_trail.json"
-    },
-    {
-      "offset": [
-        0,
-        0,
-        0
-      ],
-      "bone": "bone_root",
-      "type": "idle",
-      "filename": "/mod/disco_trail.json",
       "orientation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "filename": "/mod/disco_trail.json",
-      "orientation": [
-        0,
-        0,
-        0
-      ],
-      "bone": "bone_root",
-      "type": "idle",
-      "offset": [
         0,
         0,
         0
@@ -462,8 +201,8 @@
     "diameter": 16.6
   },
   "mesh_bounds": [
-    12.6,
-    8.71255,
-    15.6193
+    10,
+    10,
+    12
   ]
 }

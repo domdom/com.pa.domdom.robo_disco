@@ -4,19 +4,19 @@
     "display_name": "Robo Disco",
     "description": "There's no stopping this party. Seriously though, don't install this mod.",
     "author": "dom314",
-    "signature": " ",
-    "version": "1.0.5",
+    "version": "1.0.4",
     "product": [
         "Titans",
         "Classic"
     ],
     "category": [
-        "gameplay",
+        "in-game",
         "effects"
     ],
     "forum": "https://forums.uberent.com/threads/rel-client-robo-disco.69070/",
     "icon": "http://i.imgur.com/lhljUUo.png",
     "priority": 100,
-    "build": "89755",
-    "date": "2018-05-09"
+    "build": "124731",
+    "date": "2026/12/13",
+    "signature": " "
 }
